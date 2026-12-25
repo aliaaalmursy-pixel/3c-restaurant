@@ -1,0 +1,25 @@
+h1{
+    color: #f9f8f8;
+    text-align: center;
+    font-size: 30px;
+}
+body{
+    background-color: hsl(231, 78%, 7%);
+}
+p{
+    color: #f9f8f8;
+    text-align: center;
+    font-size: 25px;
+}
+label{
+    color: #f9f8f8;
+    text-align: center;
+    font-size: 25px;
+}
+a{
+    color: #eed1d1;
+    text-align: center;
+    font-size: 25px;
+}
+
+    

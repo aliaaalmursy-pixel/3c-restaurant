@@ -1,0 +1,28 @@
+body{
+    background-color: #040820;
+}
+h1{
+    color: #ffffff;
+    text-align: center;
+
+}
+p{
+    color: #ffffff;
+    text-align: center;
+    font-size: 20px;
+}
+h2{
+    color: #ffffff;
+    text-align: center;
+    font-size: 30px;
+}
+h3{
+    color: #ffffff;
+    font-size: 30px;
+}
+a{
+    color: #cf3f3f;
+ 
+    font-size: 50px;
+
+}
